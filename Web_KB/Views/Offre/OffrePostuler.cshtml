@@ -1,0 +1,72 @@
+﻿@model List<Web_KB.Models.PostulerViewModel>
+@using Web_KB.Shared
+
+@{
+    ViewData["Title"] = "Offres & Candidatures";
+    Layout = "~/Views/Shared/_NavbarLayoutRecruteur.cshtml";
+}
+
+<h2>Offres publiées & candidatures</h2>
+
+@foreach (var offre in Model)
+{
+    <div class="card mb-4">
+        <div class="card-header btnGreen text-dark">
+            <strong>Offre :</strong> @offre.OffreEmploiId
+        </div>
+
+        <div class="card-body">
+            <p>@offre.Description</p>
+
+            <h5>Candidatures</h5>
+
+            @if (!offre.Candidatures.Any())
+            {
+                <p class="text-muted">Aucune candidature</p>
+            }
+            else
+            {
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Message</th>
+                            <th>Statut</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var c in offre.Candidatures)
+                        {
+                            <tr>
+                                <td>@c.DateSoumission.ToShortDateString()</td>
+                                <td>@c.MessageMotivation</td>
+                                <td>
+                                    <form asp-action="ModifierStatut" method="post" class="d-flex gap-2">
+                                        <input type="hidden" name="candidatureId" value="@c.Id" />
+                                        <select name="statut" class="form-select">
+                                            @foreach (StatutCandidature s in Enum.GetValues(typeof(StatutCandidature)))
+                                            {
+                                                <option value="@s" selected="@(s == c.Statut)">
+                                                    @s
+                                                </option>
+                                            }
+                                        </select>
+                                           
+                                        <button type="submit" class="btn btnGreen btn-sm">Enregistrer</button>
+                                    </form>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            }
+        </div>
+    </div>
+}
+<style>
+    .btnGreen {
+        background-color: rgb(32, 124, 106) !important;
+    }
+   
+</style>

@@ -1,0 +1,347 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\E-Jobz_KhadijaBouallaoui\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|d:\\e-jobz_khadijabouallaoui\\web_kb\\controllers\\comptecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|solutionrelative:web_kb\\controllers\\comptecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|d:\\e-jobz_khadijabouallaoui\\web_kb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|solutionrelative:web_kb\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|d:\\e-jobz_khadijabouallaoui\\web_kb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|solutionrelative:web_kb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|d:\\e-jobz_khadijabouallaoui\\web_kb\\repos\\recruteurrepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|solutionrelative:web_kb\\repos\\recruteurrepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|d:\\e-jobz_khadijabouallaoui\\web_kb\\repos\\utilisateursrepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|solutionrelative:web_kb\\repos\\utilisateursrepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|d:\\e-jobz_khadijabouallaoui\\web_kb\\repos\\publicationrepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|solutionrelative:web_kb\\repos\\publicationrepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|d:\\e-jobz_khadijabouallaoui\\web_kb\\repos\\offresemploirepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|solutionrelative:web_kb\\repos\\offresemploirepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|d:\\e-jobz_khadijabouallaoui\\web_kb\\repos\\messagerepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|solutionrelative:web_kb\\repos\\messagerepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|d:\\e-jobz_khadijabouallaoui\\web_kb\\repos\\iutilisateurrepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|solutionrelative:web_kb\\repos\\iutilisateurrepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|d:\\e-jobz_khadijabouallaoui\\web_kb\\repos\\irecruteurrepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|solutionrelative:web_kb\\repos\\irecruteurrepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|d:\\e-jobz_khadijabouallaoui\\web_kb\\repos\\ipublicationrepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|solutionrelative:web_kb\\repos\\ipublicationrepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|d:\\e-jobz_khadijabouallaoui\\web_kb\\repos\\ioffresemploirepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|solutionrelative:web_kb\\repos\\ioffresemploirepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|d:\\e-jobz_khadijabouallaoui\\web_kb\\repos\\ientrepriserepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|solutionrelative:web_kb\\repos\\ientrepriserepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|d:\\e-jobz_khadijabouallaoui\\web_kb\\repos\\icandidaturerepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|solutionrelative:web_kb\\repos\\icandidaturerepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|d:\\e-jobz_khadijabouallaoui\\web_kb\\repos\\icandidatrepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|solutionrelative:web_kb\\repos\\icandidatrepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|d:\\e-jobz_khadijabouallaoui\\web_kb\\repos\\entrepriserepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|solutionrelative:web_kb\\repos\\entrepriserepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|d:\\e-jobz_khadijabouallaoui\\web_kb\\repos\\commentairerepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|solutionrelative:web_kb\\repos\\commentairerepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|d:\\e-jobz_khadijabouallaoui\\web_kb\\repos\\candidaturerepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|solutionrelative:web_kb\\repos\\candidaturerepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|d:\\e-jobz_khadijabouallaoui\\web_kb\\repos\\candidatrepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F87FC8-E802-492D-A3DD-91E86043809F}|Web_KB\\Web_KB.csproj|solutionrelative:web_kb\\repos\\candidatrepos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CompteController.cs",
+              "DocumentMoniker": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Controllers\\CompteController.cs",
+              "RelativeDocumentMoniker": "Web_KB\\Controllers\\CompteController.cs",
+              "ToolTip": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Controllers\\CompteController.cs",
+              "RelativeToolTip": "Web_KB\\Controllers\\CompteController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAA5wEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:14:05.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Web_KB\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Web_KB\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:14:01.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UtilisateursRepos.cs",
+              "DocumentMoniker": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\UtilisateursRepos.cs",
+              "RelativeDocumentMoniker": "Web_KB\\Repos\\UtilisateursRepos.cs",
+              "ToolTip": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\UtilisateursRepos.cs",
+              "RelativeToolTip": "Web_KB\\Repos\\UtilisateursRepos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:12:12.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RecruteurRepos.cs",
+              "DocumentMoniker": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\RecruteurRepos.cs",
+              "RelativeDocumentMoniker": "Web_KB\\Repos\\RecruteurRepos.cs",
+              "ToolTip": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\RecruteurRepos.cs",
+              "RelativeToolTip": "Web_KB\\Repos\\RecruteurRepos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:12:12.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PublicationRepos.cs",
+              "DocumentMoniker": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\PublicationRepos.cs",
+              "RelativeDocumentMoniker": "Web_KB\\Repos\\PublicationRepos.cs",
+              "ToolTip": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\PublicationRepos.cs",
+              "RelativeToolTip": "Web_KB\\Repos\\PublicationRepos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:12:12.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OffresEmploiRepos.cs",
+              "DocumentMoniker": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\OffresEmploiRepos.cs",
+              "RelativeDocumentMoniker": "Web_KB\\Repos\\OffresEmploiRepos.cs",
+              "ToolTip": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\OffresEmploiRepos.cs",
+              "RelativeToolTip": "Web_KB\\Repos\\OffresEmploiRepos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:12:11.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MessageRepos.cs",
+              "DocumentMoniker": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\MessageRepos.cs",
+              "RelativeDocumentMoniker": "Web_KB\\Repos\\MessageRepos.cs",
+              "ToolTip": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\MessageRepos.cs",
+              "RelativeToolTip": "Web_KB\\Repos\\MessageRepos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:12:11.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IUtilisateurRepos.cs",
+              "DocumentMoniker": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\IUtilisateurRepos.cs",
+              "RelativeDocumentMoniker": "Web_KB\\Repos\\IUtilisateurRepos.cs",
+              "ToolTip": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\IUtilisateurRepos.cs",
+              "RelativeToolTip": "Web_KB\\Repos\\IUtilisateurRepos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:12:11.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IRecruteurRepos.cs",
+              "DocumentMoniker": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\IRecruteurRepos.cs",
+              "RelativeDocumentMoniker": "Web_KB\\Repos\\IRecruteurRepos.cs",
+              "ToolTip": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\IRecruteurRepos.cs",
+              "RelativeToolTip": "Web_KB\\Repos\\IRecruteurRepos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:12:11.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IPublicationRepos.cs",
+              "DocumentMoniker": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\IPublicationRepos.cs",
+              "RelativeDocumentMoniker": "Web_KB\\Repos\\IPublicationRepos.cs",
+              "ToolTip": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\IPublicationRepos.cs",
+              "RelativeToolTip": "Web_KB\\Repos\\IPublicationRepos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:12:11.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IOffresEmploiRepos.cs",
+              "DocumentMoniker": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\IOffresEmploiRepos.cs",
+              "RelativeDocumentMoniker": "Web_KB\\Repos\\IOffresEmploiRepos.cs",
+              "ToolTip": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\IOffresEmploiRepos.cs",
+              "RelativeToolTip": "Web_KB\\Repos\\IOffresEmploiRepos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:12:11.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IEntrepriseRepos.cs",
+              "DocumentMoniker": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\IEntrepriseRepos.cs",
+              "RelativeDocumentMoniker": "Web_KB\\Repos\\IEntrepriseRepos.cs",
+              "ToolTip": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\IEntrepriseRepos.cs",
+              "RelativeToolTip": "Web_KB\\Repos\\IEntrepriseRepos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:12:11.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ICandidatureRepos.cs",
+              "DocumentMoniker": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\ICandidatureRepos.cs",
+              "RelativeDocumentMoniker": "Web_KB\\Repos\\ICandidatureRepos.cs",
+              "ToolTip": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\ICandidatureRepos.cs",
+              "RelativeToolTip": "Web_KB\\Repos\\ICandidatureRepos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:12:11.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ICandidatRepos.cs",
+              "DocumentMoniker": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\ICandidatRepos.cs",
+              "RelativeDocumentMoniker": "Web_KB\\Repos\\ICandidatRepos.cs",
+              "ToolTip": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\ICandidatRepos.cs",
+              "RelativeToolTip": "Web_KB\\Repos\\ICandidatRepos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:12:11.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EntrepriseRepos.cs",
+              "DocumentMoniker": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\EntrepriseRepos.cs",
+              "RelativeDocumentMoniker": "Web_KB\\Repos\\EntrepriseRepos.cs",
+              "ToolTip": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\EntrepriseRepos.cs",
+              "RelativeToolTip": "Web_KB\\Repos\\EntrepriseRepos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:12:11.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CommentaireRepos.cs",
+              "DocumentMoniker": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\CommentaireRepos.cs",
+              "RelativeDocumentMoniker": "Web_KB\\Repos\\CommentaireRepos.cs",
+              "ToolTip": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\CommentaireRepos.cs",
+              "RelativeToolTip": "Web_KB\\Repos\\CommentaireRepos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:12:10.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CandidatureRepos.cs",
+              "DocumentMoniker": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\CandidatureRepos.cs",
+              "RelativeDocumentMoniker": "Web_KB\\Repos\\CandidatureRepos.cs",
+              "ToolTip": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\CandidatureRepos.cs",
+              "RelativeToolTip": "Web_KB\\Repos\\CandidatureRepos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:12:10.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CandidatRepos.cs",
+              "DocumentMoniker": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\CandidatRepos.cs",
+              "RelativeDocumentMoniker": "Web_KB\\Repos\\CandidatRepos.cs",
+              "ToolTip": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Repos\\CandidatRepos.cs",
+              "RelativeToolTip": "Web_KB\\Repos\\CandidatRepos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:12:10.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Program.cs",
+              "RelativeDocumentMoniker": "Web_KB\\Program.cs",
+              "ToolTip": "D:\\E-Jobz_KhadijaBouallaoui\\Web_KB\\Program.cs*",
+              "RelativeToolTip": "Web_KB\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:10:30.766Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
